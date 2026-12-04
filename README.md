@@ -1,5 +1,13 @@
 # sonarqube-bsl-scripts <br>
 
+<div align="center">
+
+[Открыть резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf) | [Скачать резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf)
+
+[dev1c.tech](https://dev1c.tech/) — сайт специалиста разработчика, архитектора 1С, Лупонос Дмитрия
+
+</div>
+
 структура каталога системы: <каталогПроекта>\src\cf<br>
 скрипты в основном каталоге <br>
 |<br>
@@ -15,3 +23,12 @@
 ![image](https://github.com/user-attachments/assets/2225f170-813e-4372-9f0b-6d27932159fa)<br>
 https://docs.sonarsource.com/sonarqube-server/latest/analyzing-source-code/scanners/sonarscanner/#macos-and-linux<br>
 <br>
+
+<div align="center">
+
+[Открыть резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf) | [Скачать резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf)
+
+[dev1c.tech](https://dev1c.tech/) — сайт специалиста разработчика, архитектора 1С, Лупонос Дмитрия
+
+</div>
+
