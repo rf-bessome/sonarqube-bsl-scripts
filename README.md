@@ -27,7 +27,7 @@ https://docs.sonarsource.com/sonarqube-server/latest/analyzing-source-code/scann
 |<br>
 |<br>
 
-irm https://raw.githubusercontent.com/SonarSource/sonarqube-cli/refs/heads/master/user-scripts/install.ps1 | iex|<br>
+irm https://raw.githubusercontent.com/SonarSource/sonarqube-cli/refs/heads/master/user-scripts/install.ps1 | iex <br>
 Ссылка на Windows install |<br>
 |<br>
 
