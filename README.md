@@ -24,6 +24,14 @@
 https://docs.sonarsource.com/sonarqube-server/latest/analyzing-source-code/scanners/sonarscanner/#macos-and-linux<br>
 <br>
 
+|<br>
+|<br>
+
+irm https://raw.githubusercontent.com/SonarSource/sonarqube-cli/refs/heads/master/user-scripts/install.ps1 | iex|<br>
+Ссылка на Windows install |<br>
+|<br>
+
+
 <div align="center">
 
 [Открыть резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf) | [Скачать резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf)
