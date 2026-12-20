@@ -28,7 +28,7 @@ https://docs.sonarsource.com/sonarqube-server/latest/analyzing-source-code/scann
 <br>
 
 irm https://raw.githubusercontent.com/SonarSource/sonarqube-cli/refs/heads/master/user-scripts/install.ps1 | iex <br>
-[Ссылка на Windows install] https://www.sonarsource.com/sonarqube/cli/?_gl=1*t5b71x*_gcl_au*MTY4MjcxMzcxLjE3OTQ4MjAwMTkuMTYxNTc2Njc4My4xNzk0ODIxMjg1LjE3OTQ4MjEzNjc.*_ga*NTc1MTIxNzM3LjE3OTQ4MjAwMDk.*_ga_9JZ0GZ5TC6*czE3OTc3Njk2MjkkbzYkZzEkdDE3OTc3Njk5MzckajUxJGwwJGgw <br>
+[Ссылка на Windows install](https://www.sonarsource.com/sonarqube/cli/?_gl=1*t5b71x*_gcl_au*MTY4MjcxMzcxLjE3OTQ4MjAwMTkuMTYxNTc2Njc4My4xNzk0ODIxMjg1LjE3OTQ4MjEzNjc.*_ga*NTc1MTIxNzM3LjE3OTQ4MjAwMDk.*_ga_9JZ0GZ5TC6*czE3OTc3Njk2MjkkbzYkZzEkdDE3OTc3Njk5MzckajUxJGwwJGgw)<br>
 <br>
 
 
