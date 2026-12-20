@@ -31,6 +31,7 @@ irm https://raw.githubusercontent.com/SonarSource/sonarqube-cli/refs/heads/maste
 [Ссылка на Windows install](https://www.sonarsource.com/sonarqube/cli/?_gl=1*t5b71x*_gcl_au*MTY4MjcxMzcxLjE3OTQ4MjAwMTkuMTYxNTc2Njc4My4xNzk0ODIxMjg1LjE3OTQ4MjEzNjc.*_ga*NTc1MTIxNzM3LjE3OTQ4MjAwMDk.*_ga_9JZ0GZ5TC6*czE3OTc3Njk2MjkkbzYkZzEkdDE3OTc3Njk5MzckajUxJGwwJGgw)<br>
 <br>
 
+# [maven link - работает](https://repo1.maven.org/maven2/org/sonarsource/scanner/cli/sonar-scanner-cli/8.5.0.16571/sonar-scanner-cli-8.5.0.16571-windows-x64.zip)
 
 <div align="center">
 
